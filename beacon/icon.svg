@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <!-- celá ikona (čtverec bez zaoblení – Google Play i launcher si masku dělají samy): pozadí + maják -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1c2550"/><stop offset="1" stop-color="#090b16"/></linearGradient>
+    <radialGradient id="core"><stop offset="0" stop-color="#fff"/><stop offset=".45" stop-color="#ffd76a"/><stop offset="1" stop-color="#ff4d5e" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <g transform="translate(512 512) scale(.9) translate(-512 -512)"><circle cx="512" cy="512" r="380" fill="none" stroke="#4a7dff" stroke-width="34" stroke-opacity=".9" stroke-dasharray="478 119" transform="rotate(380 512 512)"/><circle cx="512" cy="512" r="300" fill="none" stroke="#2ec4a0" stroke-width="34" stroke-opacity=".9" stroke-dasharray="377 94" transform="rotate(300 512 512)"/><circle cx="512" cy="512" r="222" fill="none" stroke="#f5cf3d" stroke-width="34" stroke-opacity=".9" stroke-dasharray="279 70" transform="rotate(222 512 512)"/><circle cx="512" cy="512" r="146" fill="none" stroke="#ff8a3d" stroke-width="34" stroke-opacity=".9" stroke-dasharray="183 46" transform="rotate(146 512 512)"/><circle cx="512" cy="512" r="150" fill="url(#core)"/><circle cx="512" cy="512" r="46" fill="#fff"/></g>
+</svg>
